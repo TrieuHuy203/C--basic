@@ -1,0 +1,15 @@
+/Users/luongtrieu/Documents/my document/C#/bai17_Cshap/bai17_Cshap/bin/Debug/net6.0/bai17_Cshap
+/Users/luongtrieu/Documents/my document/C#/bai17_Cshap/bai17_Cshap/bin/Debug/net6.0/bai17_Cshap.deps.json
+/Users/luongtrieu/Documents/my document/C#/bai17_Cshap/bai17_Cshap/bin/Debug/net6.0/bai17_Cshap.runtimeconfig.json
+/Users/luongtrieu/Documents/my document/C#/bai17_Cshap/bai17_Cshap/bin/Debug/net6.0/bai17_Cshap.dll
+/Users/luongtrieu/Documents/my document/C#/bai17_Cshap/bai17_Cshap/bin/Debug/net6.0/bai17_Cshap.pdb
+/Users/luongtrieu/Documents/my document/C#/bai17_Cshap/bai17_Cshap/obj/Debug/net6.0/bai17_Cshap.csproj.AssemblyReference.cache
+/Users/luongtrieu/Documents/my document/C#/bai17_Cshap/bai17_Cshap/obj/Debug/net6.0/bai17_Cshap.GeneratedMSBuildEditorConfig.editorconfig
+/Users/luongtrieu/Documents/my document/C#/bai17_Cshap/bai17_Cshap/obj/Debug/net6.0/bai17_Cshap.AssemblyInfoInputs.cache
+/Users/luongtrieu/Documents/my document/C#/bai17_Cshap/bai17_Cshap/obj/Debug/net6.0/bai17_Cshap.AssemblyInfo.cs
+/Users/luongtrieu/Documents/my document/C#/bai17_Cshap/bai17_Cshap/obj/Debug/net6.0/bai17_Cshap.csproj.CoreCompileInputs.cache
+/Users/luongtrieu/Documents/my document/C#/bai17_Cshap/bai17_Cshap/obj/Debug/net6.0/bai17_Cshap.dll
+/Users/luongtrieu/Documents/my document/C#/bai17_Cshap/bai17_Cshap/obj/Debug/net6.0/refint/bai17_Cshap.dll
+/Users/luongtrieu/Documents/my document/C#/bai17_Cshap/bai17_Cshap/obj/Debug/net6.0/bai17_Cshap.pdb
+/Users/luongtrieu/Documents/my document/C#/bai17_Cshap/bai17_Cshap/obj/Debug/net6.0/bai17_Cshap.genruntimeconfig.cache
+/Users/luongtrieu/Documents/my document/C#/bai17_Cshap/bai17_Cshap/obj/Debug/net6.0/ref/bai17_Cshap.dll

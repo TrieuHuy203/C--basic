@@ -1,0 +1,30 @@
+﻿<Properties StartupConfiguration="{B30BBD77-9A65-4C9C-BD29-EE2DD7C9F358}|Default">
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.bai22-1-OOP-Cshap PreferredExecutionTarget="MonoDevelop.Default" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="bai22-1-OOP-Cshap/SinhVien.cs">
+    <Files>
+      <File FileName="bai22-1-OOP-Cshap/Program.cs" Line="197" Column="43" />
+      <File FileName="bai22-1-OOP-Cshap/SinhVien.cs" Line="63" Column="31" />
+      <File FileName="bai22-1-OOP-Cshap/HocSinh.cs" Line="20" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="bai22-1-OOP-Cshap" expanded="True">
+            <Node name="bai22-1-OOP-Cshap" expanded="True">
+              <Node name="SinhVien.cs" selected="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+      <Pad Id="MonoDevelop.Debugger.WatchPad">
+        <State />
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+</Properties>

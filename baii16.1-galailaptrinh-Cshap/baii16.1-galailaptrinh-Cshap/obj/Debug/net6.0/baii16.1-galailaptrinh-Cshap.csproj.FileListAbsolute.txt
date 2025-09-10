@@ -1,0 +1,15 @@
+/Users/luongtrieu/Documents/my document/C#/baii16.1-galailaptrinh-Cshap/baii16.1-galailaptrinh-Cshap/bin/Debug/net6.0/baii16.1-galailaptrinh-Cshap
+/Users/luongtrieu/Documents/my document/C#/baii16.1-galailaptrinh-Cshap/baii16.1-galailaptrinh-Cshap/bin/Debug/net6.0/baii16.1-galailaptrinh-Cshap.deps.json
+/Users/luongtrieu/Documents/my document/C#/baii16.1-galailaptrinh-Cshap/baii16.1-galailaptrinh-Cshap/bin/Debug/net6.0/baii16.1-galailaptrinh-Cshap.runtimeconfig.json
+/Users/luongtrieu/Documents/my document/C#/baii16.1-galailaptrinh-Cshap/baii16.1-galailaptrinh-Cshap/bin/Debug/net6.0/baii16.1-galailaptrinh-Cshap.dll
+/Users/luongtrieu/Documents/my document/C#/baii16.1-galailaptrinh-Cshap/baii16.1-galailaptrinh-Cshap/bin/Debug/net6.0/baii16.1-galailaptrinh-Cshap.pdb
+/Users/luongtrieu/Documents/my document/C#/baii16.1-galailaptrinh-Cshap/baii16.1-galailaptrinh-Cshap/obj/Debug/net6.0/baii16.1-galailaptrinh-Cshap.csproj.AssemblyReference.cache
+/Users/luongtrieu/Documents/my document/C#/baii16.1-galailaptrinh-Cshap/baii16.1-galailaptrinh-Cshap/obj/Debug/net6.0/baii16.1-galailaptrinh-Cshap.GeneratedMSBuildEditorConfig.editorconfig
+/Users/luongtrieu/Documents/my document/C#/baii16.1-galailaptrinh-Cshap/baii16.1-galailaptrinh-Cshap/obj/Debug/net6.0/baii16.1-galailaptrinh-Cshap.AssemblyInfoInputs.cache
+/Users/luongtrieu/Documents/my document/C#/baii16.1-galailaptrinh-Cshap/baii16.1-galailaptrinh-Cshap/obj/Debug/net6.0/baii16.1-galailaptrinh-Cshap.AssemblyInfo.cs
+/Users/luongtrieu/Documents/my document/C#/baii16.1-galailaptrinh-Cshap/baii16.1-galailaptrinh-Cshap/obj/Debug/net6.0/baii16.1-galailaptrinh-Cshap.csproj.CoreCompileInputs.cache
+/Users/luongtrieu/Documents/my document/C#/baii16.1-galailaptrinh-Cshap/baii16.1-galailaptrinh-Cshap/obj/Debug/net6.0/baii16.1-galailaptrinh-Cshap.dll
+/Users/luongtrieu/Documents/my document/C#/baii16.1-galailaptrinh-Cshap/baii16.1-galailaptrinh-Cshap/obj/Debug/net6.0/refint/baii16.1-galailaptrinh-Cshap.dll
+/Users/luongtrieu/Documents/my document/C#/baii16.1-galailaptrinh-Cshap/baii16.1-galailaptrinh-Cshap/obj/Debug/net6.0/baii16.1-galailaptrinh-Cshap.pdb
+/Users/luongtrieu/Documents/my document/C#/baii16.1-galailaptrinh-Cshap/baii16.1-galailaptrinh-Cshap/obj/Debug/net6.0/baii16.1-galailaptrinh-Cshap.genruntimeconfig.cache
+/Users/luongtrieu/Documents/my document/C#/baii16.1-galailaptrinh-Cshap/baii16.1-galailaptrinh-Cshap/obj/Debug/net6.0/ref/baii16.1-galailaptrinh-Cshap.dll

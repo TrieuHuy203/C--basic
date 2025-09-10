@@ -1,0 +1,25 @@
+﻿<Properties StartupConfiguration="{282F1F4E-75E3-4793-B463-A7FB6AE7F8CE}|Default">
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.Workbench ActiveDocument="baitap7-Cshap/Program.cs">
+    <Files>
+      <File FileName="baitap7-Cshap/Program.cs" Line="12" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="baitap7-Cshap" expanded="True">
+            <Node name="baitap7-Cshap" expanded="True">
+              <Node name="Program.cs" selected="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.baitap7-Cshap PreferredExecutionTarget="MonoDevelop.Default" />
+</Properties>

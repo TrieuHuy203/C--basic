@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "iYFGsqv4w0JYRwmPFMwBPGMyjYKpKUUUN9Z3wLkuLwzScbGCqqQD1I390ovPvs1CjP4A7xfGPJGFLVW2Zg4hJw==",
+  "success": true,
+  "projectFilePath": "/Users/luongtrieu/Documents/my document/C#/exercise/baitap11.Cshap/baitap11.Cshap/baitap11.Cshap.csproj",
+  "expectedPackageFiles": [
+    "/Users/luongtrieu/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.31/microsoft.aspnetcore.app.ref.6.0.31.nupkg.sha512",
+    "/Users/luongtrieu/.nuget/packages/microsoft.netcore.app.host.osx-arm64/6.0.31/microsoft.netcore.app.host.osx-arm64.6.0.31.nupkg.sha512",
+    "/Users/luongtrieu/.nuget/packages/microsoft.netcore.app.ref/6.0.31/microsoft.netcore.app.ref.6.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,15 @@
+/Users/luongtrieu/Documents/my document/C#/exercise/baitap27-Cshap/baitap27-Cshap/bin/Debug/net6.0/baitap27-Cshap
+/Users/luongtrieu/Documents/my document/C#/exercise/baitap27-Cshap/baitap27-Cshap/bin/Debug/net6.0/baitap27-Cshap.deps.json
+/Users/luongtrieu/Documents/my document/C#/exercise/baitap27-Cshap/baitap27-Cshap/bin/Debug/net6.0/baitap27-Cshap.runtimeconfig.json
+/Users/luongtrieu/Documents/my document/C#/exercise/baitap27-Cshap/baitap27-Cshap/bin/Debug/net6.0/baitap27-Cshap.dll
+/Users/luongtrieu/Documents/my document/C#/exercise/baitap27-Cshap/baitap27-Cshap/bin/Debug/net6.0/baitap27-Cshap.pdb
+/Users/luongtrieu/Documents/my document/C#/exercise/baitap27-Cshap/baitap27-Cshap/obj/Debug/net6.0/baitap27-Cshap.csproj.AssemblyReference.cache
+/Users/luongtrieu/Documents/my document/C#/exercise/baitap27-Cshap/baitap27-Cshap/obj/Debug/net6.0/baitap27-Cshap.GeneratedMSBuildEditorConfig.editorconfig
+/Users/luongtrieu/Documents/my document/C#/exercise/baitap27-Cshap/baitap27-Cshap/obj/Debug/net6.0/baitap27-Cshap.AssemblyInfoInputs.cache
+/Users/luongtrieu/Documents/my document/C#/exercise/baitap27-Cshap/baitap27-Cshap/obj/Debug/net6.0/baitap27-Cshap.AssemblyInfo.cs
+/Users/luongtrieu/Documents/my document/C#/exercise/baitap27-Cshap/baitap27-Cshap/obj/Debug/net6.0/baitap27-Cshap.csproj.CoreCompileInputs.cache
+/Users/luongtrieu/Documents/my document/C#/exercise/baitap27-Cshap/baitap27-Cshap/obj/Debug/net6.0/baitap27-Cshap.dll
+/Users/luongtrieu/Documents/my document/C#/exercise/baitap27-Cshap/baitap27-Cshap/obj/Debug/net6.0/refint/baitap27-Cshap.dll
+/Users/luongtrieu/Documents/my document/C#/exercise/baitap27-Cshap/baitap27-Cshap/obj/Debug/net6.0/baitap27-Cshap.pdb
+/Users/luongtrieu/Documents/my document/C#/exercise/baitap27-Cshap/baitap27-Cshap/obj/Debug/net6.0/baitap27-Cshap.genruntimeconfig.cache
+/Users/luongtrieu/Documents/my document/C#/exercise/baitap27-Cshap/baitap27-Cshap/obj/Debug/net6.0/ref/baitap27-Cshap.dll

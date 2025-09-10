@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 25.0.1706.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "baitap11.Cshap", "baitap11.Cshap\baitap11.Cshap.csproj", "{34F19261-F477-4B8A-95F5-10B1B4203A41}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{34F19261-F477-4B8A-95F5-10B1B4203A41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34F19261-F477-4B8A-95F5-10B1B4203A41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34F19261-F477-4B8A-95F5-10B1B4203A41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34F19261-F477-4B8A-95F5-10B1B4203A41}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C9FC5F28-7A2E-4776-8CF7-0BD40583F175}
+	EndGlobalSection
+EndGlobal

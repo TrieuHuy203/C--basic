@@ -1,0 +1,26 @@
+﻿<Properties StartupConfiguration="{61FBFA6F-B049-48C3-8123-CBCB0CB09EB5}|Default">
+  <MonoDevelop.Ide.Workbench ActiveDocument="bai17_Cshap/Program.cs">
+    <Files>
+      <File FileName="bai17_Cshap/Program.cs" Line="57" Column="40" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="bai17_Cshap" expanded="True">
+            <Node name="bai17_Cshap" expanded="True" />
+          </Node>
+        </State>
+      </Pad>
+      <Pad Id="MonoDevelop.Debugger.WatchPad">
+        <State />
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.ItemProperties.bai17__Cshap PreferredExecutionTarget="MonoDevelop.Default" />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+</Properties>

@@ -1,0 +1,15 @@
+/Users/luongtrieu/Documents/my document/C#/bai22-1-OOP-Cshap/bai22-1-OOP-Cshap/obj/Debug/net6.0/bai22-1-OOP-Cshap.csproj.AssemblyReference.cache
+/Users/luongtrieu/Documents/my document/C#/bai22-1-OOP-Cshap/bai22-1-OOP-Cshap/obj/Debug/net6.0/bai22-1-OOP-Cshap.GeneratedMSBuildEditorConfig.editorconfig
+/Users/luongtrieu/Documents/my document/C#/bai22-1-OOP-Cshap/bai22-1-OOP-Cshap/obj/Debug/net6.0/bai22-1-OOP-Cshap.AssemblyInfoInputs.cache
+/Users/luongtrieu/Documents/my document/C#/bai22-1-OOP-Cshap/bai22-1-OOP-Cshap/obj/Debug/net6.0/bai22-1-OOP-Cshap.AssemblyInfo.cs
+/Users/luongtrieu/Documents/my document/C#/bai22-1-OOP-Cshap/bai22-1-OOP-Cshap/obj/Debug/net6.0/bai22-1-OOP-Cshap.csproj.CoreCompileInputs.cache
+/Users/luongtrieu/Documents/my document/C#/bai22-1-OOP-Cshap/bai22-1-OOP-Cshap/bin/Debug/net6.0/bai22-1-OOP-Cshap
+/Users/luongtrieu/Documents/my document/C#/bai22-1-OOP-Cshap/bai22-1-OOP-Cshap/bin/Debug/net6.0/bai22-1-OOP-Cshap.deps.json
+/Users/luongtrieu/Documents/my document/C#/bai22-1-OOP-Cshap/bai22-1-OOP-Cshap/bin/Debug/net6.0/bai22-1-OOP-Cshap.runtimeconfig.json
+/Users/luongtrieu/Documents/my document/C#/bai22-1-OOP-Cshap/bai22-1-OOP-Cshap/bin/Debug/net6.0/bai22-1-OOP-Cshap.dll
+/Users/luongtrieu/Documents/my document/C#/bai22-1-OOP-Cshap/bai22-1-OOP-Cshap/bin/Debug/net6.0/bai22-1-OOP-Cshap.pdb
+/Users/luongtrieu/Documents/my document/C#/bai22-1-OOP-Cshap/bai22-1-OOP-Cshap/obj/Debug/net6.0/bai22-1-OOP-Cshap.dll
+/Users/luongtrieu/Documents/my document/C#/bai22-1-OOP-Cshap/bai22-1-OOP-Cshap/obj/Debug/net6.0/refint/bai22-1-OOP-Cshap.dll
+/Users/luongtrieu/Documents/my document/C#/bai22-1-OOP-Cshap/bai22-1-OOP-Cshap/obj/Debug/net6.0/bai22-1-OOP-Cshap.pdb
+/Users/luongtrieu/Documents/my document/C#/bai22-1-OOP-Cshap/bai22-1-OOP-Cshap/obj/Debug/net6.0/bai22-1-OOP-Cshap.genruntimeconfig.cache
+/Users/luongtrieu/Documents/my document/C#/bai22-1-OOP-Cshap/bai22-1-OOP-Cshap/obj/Debug/net6.0/ref/bai22-1-OOP-Cshap.dll

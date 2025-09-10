@@ -1,0 +1,15 @@
+/Users/luongtrieu/Documents/my document/C#/bai15-Cshap/bai15-Cshap/bin/Debug/net6.0/bai15-Cshap
+/Users/luongtrieu/Documents/my document/C#/bai15-Cshap/bai15-Cshap/bin/Debug/net6.0/bai15-Cshap.deps.json
+/Users/luongtrieu/Documents/my document/C#/bai15-Cshap/bai15-Cshap/bin/Debug/net6.0/bai15-Cshap.runtimeconfig.json
+/Users/luongtrieu/Documents/my document/C#/bai15-Cshap/bai15-Cshap/bin/Debug/net6.0/bai15-Cshap.dll
+/Users/luongtrieu/Documents/my document/C#/bai15-Cshap/bai15-Cshap/bin/Debug/net6.0/bai15-Cshap.pdb
+/Users/luongtrieu/Documents/my document/C#/bai15-Cshap/bai15-Cshap/obj/Debug/net6.0/bai15-Cshap.csproj.AssemblyReference.cache
+/Users/luongtrieu/Documents/my document/C#/bai15-Cshap/bai15-Cshap/obj/Debug/net6.0/bai15-Cshap.GeneratedMSBuildEditorConfig.editorconfig
+/Users/luongtrieu/Documents/my document/C#/bai15-Cshap/bai15-Cshap/obj/Debug/net6.0/bai15-Cshap.AssemblyInfoInputs.cache
+/Users/luongtrieu/Documents/my document/C#/bai15-Cshap/bai15-Cshap/obj/Debug/net6.0/bai15-Cshap.AssemblyInfo.cs
+/Users/luongtrieu/Documents/my document/C#/bai15-Cshap/bai15-Cshap/obj/Debug/net6.0/bai15-Cshap.csproj.CoreCompileInputs.cache
+/Users/luongtrieu/Documents/my document/C#/bai15-Cshap/bai15-Cshap/obj/Debug/net6.0/bai15-Cshap.dll
+/Users/luongtrieu/Documents/my document/C#/bai15-Cshap/bai15-Cshap/obj/Debug/net6.0/refint/bai15-Cshap.dll
+/Users/luongtrieu/Documents/my document/C#/bai15-Cshap/bai15-Cshap/obj/Debug/net6.0/bai15-Cshap.pdb
+/Users/luongtrieu/Documents/my document/C#/bai15-Cshap/bai15-Cshap/obj/Debug/net6.0/bai15-Cshap.genruntimeconfig.cache
+/Users/luongtrieu/Documents/my document/C#/bai15-Cshap/bai15-Cshap/obj/Debug/net6.0/ref/bai15-Cshap.dll

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 25.0.1706.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "bai20-galailaptrinh-Cshap", "bai20-galailaptrinh-Cshap\bai20-galailaptrinh-Cshap.csproj", "{6405FC64-A6AC-49CC-8606-75B980431804}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6405FC64-A6AC-49CC-8606-75B980431804}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6405FC64-A6AC-49CC-8606-75B980431804}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6405FC64-A6AC-49CC-8606-75B980431804}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6405FC64-A6AC-49CC-8606-75B980431804}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0CC603E3-D140-4F4A-AF36-5B1E15BA363D}
+	EndGlobalSection
+EndGlobal
